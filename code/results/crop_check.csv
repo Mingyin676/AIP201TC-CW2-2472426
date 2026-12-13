@@ -1,0 +1,736 @@
+image_id,truth,box_group,fraction_retained,center_201,head_201,center_202,head_202,center_203,head_203
+Abyssinian_172,Abyssinian,clipped,0.8339096590971795,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian
+Abyssinian_156,Abyssinian,clipped,0.9474199591280654,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian
+Abyssinian_102,Abyssinian,clipped,0.9070438293829383,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian
+Abyssinian_111,Abyssinian,inside,1.0,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian
+Abyssinian_121,Abyssinian,clipped,0.9796626984126985,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon
+Abyssinian_15,Abyssinian,clipped,0.859181282658336,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian
+Abyssinian_150,Abyssinian,clipped,0.7359745330901863,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian
+Abyssinian_108,Abyssinian,clipped,0.8785185552308534,Abyssinian,Maine Coon,Abyssinian,Maine Coon,Abyssinian,Abyssinian
+Abyssinian_178,Abyssinian,clipped,0.944,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian
+Abyssinian_138,Abyssinian,inside,1.0,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian
+Abyssinian_137,Abyssinian,inside,1.0,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian
+Abyssinian_191,Abyssinian,clipped,0.8325899494498961,Bengal,Bengal,Bengal,Bengal,Abyssinian,Abyssinian
+Abyssinian_16,Abyssinian,clipped,0.2690102218898032,Shiba Inu,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian
+Abyssinian_170,Abyssinian,inside,1.0,Russian Blue,British Shorthair,Russian Blue,British Shorthair,Russian Blue,British Shorthair
+Abyssinian_135,Abyssinian,clipped,0.7805859617602698,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian
+Abyssinian_17,Abyssinian,inside,1.0,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian
+Abyssinian_180,Abyssinian,clipped,0.6701636818375325,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian
+Abyssinian_129,Abyssinian,clipped,0.9147582697201019,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian
+Abyssinian_109,Abyssinian,clipped,0.3180672268907563,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian
+Abyssinian_177,Abyssinian,clipped,0.924036173250833,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian,Abyssinian
+american_bulldog_126,American Bulldog,clipped,0.395178990388254,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog
+american_bulldog_190,American Bulldog,inside,1.0,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog
+american_bulldog_192,American Bulldog,clipped,0.958971502831152,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog
+american_bulldog_182,American Bulldog,clipped,0.8991595961749482,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog
+american_bulldog_201,American Bulldog,inside,1.0,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog
+american_bulldog_108,American Bulldog,inside,1.0,Beagle,Beagle,Beagle,Beagle,Beagle,Beagle
+american_bulldog_137,American Bulldog,inside,1.0,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog
+american_bulldog_194,American Bulldog,clipped,0.8559366225431208,American Bulldog,Beagle,American Bulldog,Beagle,American Bulldog,Beagle
+american_bulldog_199,American Bulldog,clipped,0.8888593657702131,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog
+american_bulldog_173,American Bulldog,clipped,0.7146389713155292,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog
+american_bulldog_11,American Bulldog,inside,1.0,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog
+american_bulldog_16,American Bulldog,inside,1.0,American Bulldog,American Bulldog,American Bulldog,Staffordshire Bull Terrier,American Bulldog,American Bulldog
+american_bulldog_175,American Bulldog,clipped,0.9851425106124924,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog
+american_bulldog_141,American Bulldog,clipped,0.9096185737976783,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog
+american_bulldog_125,American Bulldog,clipped,0.9148995535714285,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog
+american_bulldog_198,American Bulldog,clipped,0.9364285714285715,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog
+american_bulldog_113,American Bulldog,clipped,0.7982462909132585,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog
+american_bulldog_185,American Bulldog,clipped,0.8644158628081458,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog
+american_bulldog_161,American Bulldog,clipped,0.5880376344086021,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog
+american_bulldog_144,American Bulldog,inside,1.0,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog
+american_pit_bull_terrier_179,American Pit Bull Terrier,clipped,0.8479208584842387,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier
+american_pit_bull_terrier_119,American Pit Bull Terrier,inside,1.0,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier
+american_pit_bull_terrier_126,American Pit Bull Terrier,clipped,0.8031615747074023,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier
+american_pit_bull_terrier_155,American Pit Bull Terrier,inside,1.0,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier
+american_pit_bull_terrier_129,American Pit Bull Terrier,clipped,0.517148716498126,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier
+american_pit_bull_terrier_140,American Pit Bull Terrier,clipped,0.8785746570491316,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier
+american_pit_bull_terrier_130,American Pit Bull Terrier,clipped,0.6886266981881651,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier
+american_pit_bull_terrier_176,American Pit Bull Terrier,clipped,0.9739130434782608,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier
+american_pit_bull_terrier_190,American Pit Bull Terrier,inside,1.0,American Pit Bull Terrier,Beagle,Beagle,Beagle,American Pit Bull Terrier,Beagle
+american_pit_bull_terrier_109,American Pit Bull Terrier,clipped,0.8281637717121588,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier
+american_pit_bull_terrier_115,American Pit Bull Terrier,clipped,0.561695340093426,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier
+american_pit_bull_terrier_11,American Pit Bull Terrier,clipped,0.6173236156632741,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier
+american_pit_bull_terrier_171,American Pit Bull Terrier,clipped,0.955056179775281,American Pit Bull Terrier,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,American Pit Bull Terrier,Miniature Pinscher
+american_pit_bull_terrier_16,American Pit Bull Terrier,clipped,0.8804213135068153,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier
+american_pit_bull_terrier_173,American Pit Bull Terrier,inside,1.0,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier
+american_pit_bull_terrier_152,American Pit Bull Terrier,clipped,0.7390789737645721,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier
+american_pit_bull_terrier_161,American Pit Bull Terrier,clipped,0.9663636363636364,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier
+american_pit_bull_terrier_101,American Pit Bull Terrier,inside,1.0,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier
+american_pit_bull_terrier_123,American Pit Bull Terrier,clipped,0.8990672884743505,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier
+american_pit_bull_terrier_110,American Pit Bull Terrier,inside,1.0,American Pit Bull Terrier,American Pit Bull Terrier,Miniature Pinscher,American Pit Bull Terrier,Shiba Inu,American Pit Bull Terrier
+basset_hound_183,Basset Hound,clipped,0.9302808174335951,Beagle,Basset Hound,Beagle,Beagle,Basset Hound,Basset Hound
+basset_hound_123,Basset Hound,inside,1.0,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound
+basset_hound_140,Basset Hound,inside,1.0,Beagle,Beagle,Beagle,Beagle,Basset Hound,Beagle
+basset_hound_167,Basset Hound,inside,1.0,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound
+basset_hound_104,Basset Hound,inside,1.0,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound
+basset_hound_150,Basset Hound,clipped,0.7790649334689778,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound
+basset_hound_131,Basset Hound,clipped,0.9459292763157895,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound
+basset_hound_142,Basset Hound,clipped,0.9402099693564062,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound
+basset_hound_115,Basset Hound,inside,1.0,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound
+basset_hound_102,Basset Hound,clipped,0.5656565656565657,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound
+basset_hound_132,Basset Hound,clipped,0.6963255404000354,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound
+basset_hound_174,Basset Hound,clipped,0.7107417800453515,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound
+basset_hound_138,Basset Hound,inside,1.0,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound
+basset_hound_152,Basset Hound,inside,1.0,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound
+basset_hound_114,Basset Hound,inside,1.0,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound
+basset_hound_168,Basset Hound,clipped,0.7550542406311637,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound
+basset_hound_143,Basset Hound,inside,1.0,Basset Hound,English Cocker Spaniel,Basset Hound,English Cocker Spaniel,Basset Hound,English Cocker Spaniel
+basset_hound_175,Basset Hound,clipped,0.9139492753623188,Basset Hound,Basset Hound,Miniature Pinscher,Basset Hound,Miniature Pinscher,Basset Hound
+basset_hound_188,Basset Hound,clipped,0.7040009308062896,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound
+basset_hound_148,Basset Hound,clipped,0.904233870967742,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound,Basset Hound
+beagle_192,Beagle,inside,1.0,Beagle,Beagle,Beagle,Beagle,Beagle,Beagle
+beagle_116,Beagle,inside,1.0,Beagle,Beagle,Beagle,Saint Bernard,Beagle,Beagle
+beagle_146,Beagle,clipped,0.5104952237305178,Beagle,Beagle,Beagle,Beagle,Beagle,Beagle
+beagle_183,Beagle,clipped,0.9289617486338798,Beagle,Beagle,Beagle,Beagle,Beagle,Beagle
+beagle_147,Beagle,inside,1.0,Beagle,Sphynx,Beagle,Sphynx,Beagle,Sphynx
+beagle_129,Beagle,inside,1.0,Beagle,Beagle,Beagle,Beagle,Beagle,Beagle
+beagle_181,Beagle,clipped,0.610497282742005,Beagle,Beagle,Beagle,Beagle,Beagle,Beagle
+beagle_121,Beagle,clipped,0.830243529261762,Beagle,Beagle,Beagle,Beagle,Beagle,Beagle
+beagle_152,Beagle,inside,1.0,Beagle,Beagle,Beagle,Beagle,Beagle,Beagle
+beagle_180,Beagle,clipped,0.6583598163841808,Beagle,Beagle,Beagle,Beagle,Beagle,Beagle
+beagle_169,Beagle,clipped,0.8060564241944341,Beagle,Beagle,Beagle,Beagle,Beagle,Beagle
+beagle_143,Beagle,inside,1.0,Beagle,Beagle,Beagle,Beagle,Beagle,Beagle
+beagle_162,Beagle,clipped,0.8958333333333333,Beagle,Beagle,Beagle,Beagle,Beagle,Beagle
+beagle_177,Beagle,clipped,0.8329564712694973,Beagle,Beagle,Beagle,Beagle,Beagle,Beagle
+beagle_140,Beagle,inside,1.0,Beagle,Beagle,Beagle,Beagle,Beagle,Beagle
+beagle_115,Beagle,inside,1.0,Basset Hound,Basset Hound,Beagle,Basset Hound,Basset Hound,Basset Hound
+beagle_136,Beagle,clipped,0.85117891707877,Beagle,Beagle,Beagle,Beagle,Beagle,Beagle
+beagle_188,Beagle,clipped,0.7173161411299604,Beagle,Beagle,Beagle,Beagle,Beagle,Beagle
+beagle_137,Beagle,inside,1.0,Beagle,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu
+beagle_168,Beagle,clipped,0.8604574599663337,Beagle,Beagle,Beagle,Beagle,Beagle,Beagle
+Bengal_125,Bengal,inside,1.0,Egyptian Mau,Bengal,Egyptian Mau,Bengal,Egyptian Mau,Egyptian Mau
+Bengal_115,Bengal,clipped,0.3538647342995169,Bengal,Maine Coon,Bengal,Maine Coon,Egyptian Mau,Maine Coon
+Bengal_189,Bengal,clipped,0.6876080908338973,Egyptian Mau,Bengal,Egyptian Mau,Bengal,Egyptian Mau,Egyptian Mau
+Bengal_124,Bengal,clipped,0.6254528985507246,Bengal,Egyptian Mau,Bengal,Egyptian Mau,Egyptian Mau,Egyptian Mau
+Bengal_104,Bengal,clipped,0.9558333333333334,Bengal,Bengal,Bengal,Bengal,Bengal,Bengal
+Bengal_119,Bengal,clipped,0.6994399953574745,Bengal,Bengal,Bengal,Bengal,Egyptian Mau,Bengal
+Bengal_15,Bengal,inside,1.0,Bengal,Bengal,Bengal,Bengal,Bengal,Bengal
+Bengal_118,Bengal,inside,1.0,Bengal,Bengal,Bengal,Bengal,Egyptian Mau,Bengal
+Bengal_158,Bengal,clipped,0.8419117647058824,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier
+Bengal_159,Bengal,clipped,0.70703125,Bengal,Bengal,Bengal,Bengal,Bengal,Bengal
+Bengal_120,Bengal,inside,1.0,Bengal,Bengal,Bengal,Bengal,Bengal,Bengal
+Bengal_135,Bengal,clipped,0.0,Bengal,Bengal,Bengal,Bengal,Bengal,Bengal
+Bengal_122,Bengal,clipped,0.5438034188034188,Bengal,Bengal,Bengal,Bengal,Bengal,Egyptian Mau
+Bengal_117,Bengal,inside,1.0,Bengal,Bengal,Bengal,Bengal,Egyptian Mau,Egyptian Mau
+Bengal_138,Bengal,clipped,0.9028141361256544,Bengal,Bengal,Bengal,Bengal,Bengal,Bengal
+Bengal_148,Bengal,clipped,0.8980135658914729,Bengal,Bengal,Bengal,Bengal,Bengal,Bengal
+Bengal_162,Bengal,inside,1.0,Bengal,Bengal,Bengal,Egyptian Mau,Bengal,Egyptian Mau
+Bengal_128,Bengal,clipped,0.3884241959944341,Bengal,Bengal,Bengal,Bengal,Bengal,Bengal
+Bengal_140,Bengal,clipped,0.1377028109685041,Bengal,Bengal,Bengal,Bengal,Bengal,Bengal
+Bengal_14,Bengal,inside,1.0,Bengal,Bengal,Bengal,Bengal,Bengal,Abyssinian
+Birman_129,Birman,inside,1.0,Birman,Birman,Birman,Birman,Birman,Birman
+Birman_137,Birman,inside,1.0,Siamese,Birman,Birman,Birman,Siamese,Birman
+Birman_167,Birman,inside,1.0,Birman,Ragdoll,Birman,Birman,Birman,Ragdoll
+Birman_120,Birman,clipped,0.9790865457792569,Birman,Birman,Birman,Birman,Birman,Birman
+Birman_189,Birman,inside,1.0,Birman,Birman,Birman,Birman,Birman,Birman
+Birman_179,Birman,inside,1.0,Birman,Birman,Birman,Birman,Birman,Birman
+Birman_112,Birman,clipped,0.7949537248870298,Birman,Birman,Birman,Birman,Birman,Birman
+Birman_17,Birman,clipped,0.5976123595505617,Birman,Birman,Birman,Birman,Ragdoll,Birman
+Birman_149,Birman,clipped,0.9661111420768073,Birman,Birman,Birman,Birman,Birman,Birman
+Birman_181,Birman,clipped,0.8940385217440802,Birman,Birman,Birman,Birman,Birman,Birman
+Birman_166,Birman,inside,1.0,Birman,Birman,Birman,Birman,Birman,Birman
+Birman_141,Birman,clipped,0.8973063973063974,Birman,Birman,Birman,Birman,Birman,Birman
+Birman_161,Birman,inside,1.0,Birman,Birman,Birman,Birman,Birman,Birman
+Birman_114,Birman,clipped,0.8642595065638368,Birman,Birman,Birman,Birman,Birman,Birman
+Birman_126,Birman,inside,1.0,Birman,Birman,Birman,Birman,Birman,Birman
+Birman_165,Birman,clipped,0.8643748161607464,Birman,Birman,Birman,Birman,Birman,Birman
+Birman_151,Birman,inside,1.0,Birman,Birman,Birman,Birman,Birman,Birman
+Birman_184,Birman,clipped,0.921747656657611,Birman,Birman,Birman,Birman,Birman,Birman
+Birman_169,Birman,clipped,0.7863984674329502,Birman,Birman,Birman,Birman,Birman,Birman
+Birman_153,Birman,clipped,0.9577212044724025,Ragdoll,Birman,Birman,Birman,Ragdoll,Ragdoll
+Bombay_16,Bombay,clipped,0.8405101802810254,Bombay,Bombay,Bombay,Bombay,Bombay,Bombay
+Bombay_114,Bombay,inside,1.0,Bombay,Bombay,Bombay,Bombay,Bombay,Bombay
+Bombay_191,Bombay,clipped,0.8918964535116773,Bombay,Bombay,Bombay,Bombay,Bombay,Bombay
+Bombay_198,Bombay,clipped,0.9296875,Bombay,Bombay,Bombay,Bombay,Bombay,Bombay
+Bombay_173,Bombay,clipped,0.9882078500192611,Bombay,Bombay,Bombay,Bombay,Bombay,Bombay
+Bombay_131,Bombay,clipped,0.9731691919191919,Bombay,Bombay,Bombay,Bombay,Bombay,Bombay
+Bombay_159,Bombay,clipped,0.9589448015960983,Bombay,Bombay,Bombay,Bombay,Bombay,Bombay
+Bombay_161,Bombay,clipped,0.8904789719626168,Bombay,Bombay,Bombay,Bombay,Bombay,Bombay
+Bombay_128,Bombay,clipped,0.789448102160753,Bombay,Bombay,Bombay,Bombay,Bombay,Bombay
+Bombay_157,Bombay,clipped,0.551204935318583,Bombay,Bombay,Bombay,Bombay,Bombay,Bombay
+Bombay_144,Bombay,clipped,0.474463430808048,Bombay,Bombay,Bombay,Bombay,Bombay,Bombay
+Bombay_132,Bombay,inside,1.0,Bombay,Bombay,Bombay,Bombay,Bombay,Bombay
+Bombay_13,Bombay,clipped,0.5195727622481099,Bombay,Bombay,Bombay,Bombay,Bombay,Bombay
+Bombay_133,Bombay,clipped,0.9421106557377049,Bombay,Bombay,Bombay,Bombay,Bombay,Bombay
+Bombay_19,Bombay,inside,1.0,Bombay,Bombay,Bombay,Bombay,Bombay,Bombay
+Bombay_140,Bombay,clipped,0.9656019656019657,Bombay,Bombay,Bombay,Bombay,Bombay,Bombay
+Bombay_122,Bombay,clipped,0.13170605485596004,Bombay,Bombay,Bombay,Bombay,Bombay,Bombay
+Bombay_116,Bombay,clipped,0.659512937940665,Bombay,Bombay,Bombay,Bombay,Bombay,Bombay
+Bombay_126,Bombay,clipped,0.8156846121237813,Bombay,Bombay,Bombay,Bombay,Bombay,Bombay
+boxer_138,Boxer,clipped,0.8029575092032195,Boxer,Boxer,Boxer,Boxer,Boxer,Boxer
+boxer_140,Boxer,inside,1.0,Boxer,Boxer,Boxer,Boxer,Boxer,Boxer
+boxer_177,Boxer,clipped,0.8048952255256089,Boxer,Boxer,Boxer,Boxer,Boxer,Boxer
+boxer_131,Boxer,clipped,0.6318267419962336,Staffordshire Bull Terrier,Boxer,Staffordshire Bull Terrier,Boxer,Staffordshire Bull Terrier,Boxer
+boxer_103,Boxer,inside,1.0,Boxer,Boxer,Boxer,Boxer,Boxer,Boxer
+boxer_132,Boxer,clipped,0.8705662183923055,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog,American Bulldog
+boxer_164,Boxer,inside,1.0,Boxer,Boxer,Boxer,Boxer,Boxer,Boxer
+boxer_159,Boxer,clipped,0.8782082606166377,Boxer,Boxer,Boxer,Boxer,Boxer,Boxer
+boxer_119,Boxer,inside,1.0,Boxer,Boxer,Boxer,Boxer,Boxer,Boxer
+boxer_165,Boxer,clipped,0.8736330268286222,Boxer,Boxer,Boxer,Boxer,Boxer,Boxer
+boxer_11,Boxer,clipped,0.7829880703937594,Boxer,Boxer,Boxer,Boxer,Boxer,Boxer
+boxer_190,Boxer,clipped,0.8592612533365688,Boxer,Boxer,Boxer,Boxer,Boxer,Boxer
+boxer_187,Boxer,clipped,0.7617493472584858,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier
+boxer_17,Boxer,clipped,0.9322709163346614,Boxer,Boxer,Boxer,Boxer,Boxer,Boxer
+boxer_142,Boxer,inside,1.0,Boxer,Boxer,Boxer,Boxer,Boxer,Boxer
+boxer_16,Boxer,inside,1.0,Boxer,Boxer,Boxer,Boxer,Boxer,Boxer
+boxer_184,Boxer,clipped,0.8596091595731926,Boxer,Boxer,Boxer,Boxer,Boxer,Boxer
+boxer_118,Boxer,inside,1.0,Boxer,Saint Bernard,Boxer,Saint Bernard,Boxer,Saint Bernard
+boxer_147,Boxer,clipped,0.9294051204819277,Boxer,Boxer,Boxer,Boxer,Boxer,Boxer
+boxer_150,Boxer,inside,1.0,Boxer,Boxer,Boxer,Boxer,Boxer,Boxer
+British_Shorthair_10,British Shorthair,clipped,0.6059941520467836,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair
+British_Shorthair_124,British Shorthair,clipped,0.9453125,Russian Blue,Maine Coon,British Shorthair,British Shorthair,British Shorthair,British Shorthair
+British_Shorthair_168,British Shorthair,clipped,0.653287168280967,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair
+British_Shorthair_103,British Shorthair,inside,1.0,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair
+British_Shorthair_118,British Shorthair,clipped,0.771680216802168,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair
+British_Shorthair_207,British Shorthair,clipped,0.9775333985011404,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair
+British_Shorthair_125,British Shorthair,clipped,0.5785255389709953,Russian Blue,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair
+British_Shorthair_193,British Shorthair,clipped,0.9650737611902659,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair
+British_Shorthair_122,British Shorthair,inside,1.0,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair
+British_Shorthair_205,British Shorthair,clipped,0.6867469879518072,British Shorthair,Russian Blue,British Shorthair,Russian Blue,British Shorthair,Russian Blue
+British_Shorthair_187,British Shorthair,inside,1.0,British Shorthair,British Shorthair,Russian Blue,British Shorthair,British Shorthair,British Shorthair
+British_Shorthair_120,British Shorthair,inside,1.0,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair
+British_Shorthair_126,British Shorthair,inside,1.0,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair
+British_Shorthair_112,British Shorthair,inside,1.0,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair
+British_Shorthair_136,British Shorthair,inside,1.0,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair
+British_Shorthair_190,British Shorthair,clipped,0.7167657023487695,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair
+British_Shorthair_158,British Shorthair,inside,1.0,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair
+British_Shorthair_200,British Shorthair,inside,1.0,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair
+British_Shorthair_198,British Shorthair,clipped,0.9490266393442622,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair
+British_Shorthair_117,British Shorthair,inside,1.0,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair,British Shorthair
+chihuahua_138,Chihuahua,inside,1.0,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua
+chihuahua_122,Chihuahua,inside,1.0,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua
+chihuahua_157,Chihuahua,clipped,0.6965834268813955,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua
+chihuahua_101,Chihuahua,inside,1.0,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua
+chihuahua_102,Chihuahua,clipped,0.682495265151515,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua
+chihuahua_171,Chihuahua,inside,1.0,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher
+chihuahua_159,Chihuahua,clipped,0.8641098484848485,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher
+chihuahua_168,Chihuahua,clipped,0.7190418753294578,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua
+chihuahua_129,Chihuahua,clipped,0.7966446365022878,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua
+chihuahua_185,Chihuahua,inside,1.0,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua
+chihuahua_16,Chihuahua,clipped,0.8041693909092106,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua
+chihuahua_152,Chihuahua,inside,1.0,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua
+chihuahua_150,Chihuahua,inside,1.0,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua
+chihuahua_144,Chihuahua,inside,1.0,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua
+chihuahua_175,Chihuahua,inside,1.0,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua
+chihuahua_156,Chihuahua,clipped,0.9068708609271523,Miniature Pinscher,Chihuahua,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Chihuahua
+chihuahua_184,Chihuahua,inside,1.0,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua
+chihuahua_104,Chihuahua,clipped,0.8858965672990062,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua
+chihuahua_160,Chihuahua,clipped,0.8072119039860975,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua
+chihuahua_105,Chihuahua,clipped,0.6830043021993486,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua,Chihuahua
+Egyptian_Mau_184,Egyptian Mau,inside,1.0,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau
+Egyptian_Mau_110,Egyptian Mau,clipped,0.6843881856540084,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau
+Egyptian_Mau_178,Egyptian Mau,clipped,0.6249342055793669,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau
+Egyptian_Mau_140,Egyptian Mau,inside,1.0,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau
+Egyptian_Mau_112,Egyptian Mau,clipped,0.9664977477477477,Egyptian Mau,British Shorthair,Egyptian Mau,British Shorthair,Egyptian Mau,Egyptian Mau
+Egyptian_Mau_128,Egyptian Mau,clipped,0.49237111649453863,Bengal,Bengal,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau
+Egyptian_Mau_118,Egyptian Mau,clipped,0.9012276785714285,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau
+Egyptian_Mau_164,Egyptian Mau,clipped,0.7388212700801909,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau
+Egyptian_Mau_127,Egyptian Mau,clipped,0.3625574617672686,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau
+Egyptian_Mau_165,Egyptian Mau,clipped,0.4792716393345445,Bengal,Bengal,Bengal,Bengal,Egyptian Mau,Bengal
+Egyptian_Mau_171,Egyptian Mau,inside,1.0,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau
+Egyptian_Mau_134,Egyptian Mau,clipped,0.5142440253512798,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau
+Egyptian_Mau_121,Egyptian Mau,inside,1.0,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau
+Egyptian_Mau_194,Egyptian Mau,inside,1.0,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau
+Egyptian_Mau_116,Egyptian Mau,clipped,0.8247282608695653,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau
+Egyptian_Mau_102,Egyptian Mau,inside,1.0,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau
+Egyptian_Mau_147,Egyptian Mau,clipped,0.5983237870619944,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau
+Egyptian_Mau_141,Egyptian Mau,clipped,0.7221383267894895,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau,Egyptian Mau
+english_cocker_spaniel_119,English Cocker Spaniel,inside,1.0,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel
+english_cocker_spaniel_142,English Cocker Spaniel,inside,1.0,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel
+english_cocker_spaniel_126,English Cocker Spaniel,inside,1.0,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel
+english_cocker_spaniel_103,English Cocker Spaniel,clipped,0.8518668831168832,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel
+english_cocker_spaniel_151,English Cocker Spaniel,clipped,0.5527912052597046,English Cocker Spaniel,English Cocker Spaniel,English Setter,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel
+english_cocker_spaniel_13,English Cocker Spaniel,clipped,0.7232335661712523,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel
+english_cocker_spaniel_11,English Cocker Spaniel,clipped,0.9167017693917099,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel
+english_cocker_spaniel_123,English Cocker Spaniel,clipped,0.7610182794370646,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel
+english_cocker_spaniel_124,English Cocker Spaniel,inside,1.0,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel
+english_cocker_spaniel_181,English Cocker Spaniel,clipped,0.9853174603174603,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel
+english_cocker_spaniel_166,English Cocker Spaniel,clipped,0.8798646514775548,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel
+english_cocker_spaniel_176,English Cocker Spaniel,clipped,0.7157785715216146,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired
+english_cocker_spaniel_127,English Cocker Spaniel,inside,1.0,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel
+english_cocker_spaniel_104,English Cocker Spaniel,clipped,0.9937718531468531,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel
+english_cocker_spaniel_117,English Cocker Spaniel,clipped,0.7844126942970008,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel
+english_cocker_spaniel_17,English Cocker Spaniel,inside,1.0,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel
+english_cocker_spaniel_139,English Cocker Spaniel,clipped,0.93896484375,Newfoundland,English Cocker Spaniel,Newfoundland,Newfoundland,Newfoundland,English Cocker Spaniel
+english_cocker_spaniel_105,English Cocker Spaniel,clipped,0.7805655117483077,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel
+english_cocker_spaniel_145,English Cocker Spaniel,inside,1.0,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel,English Cocker Spaniel
+english_setter_117,English Setter,inside,1.0,English Setter,English Setter,English Setter,English Setter,English Setter,English Setter
+english_setter_115,English Setter,clipped,0.97808908045977,English Setter,English Setter,English Setter,English Setter,English Setter,English Setter
+english_setter_166,English Setter,inside,1.0,English Setter,English Setter,English Setter,English Setter,English Setter,English Setter
+english_setter_10,English Setter,clipped,0.7924147056719834,English Setter,English Setter,English Setter,English Setter,English Setter,English Setter
+english_setter_13,English Setter,clipped,0.5237560793116348,English Setter,English Setter,English Setter,English Setter,English Setter,English Setter
+english_setter_146,English Setter,clipped,0.7875386865285855,English Setter,English Setter,English Setter,English Setter,English Setter,English Setter
+english_setter_165,English Setter,inside,1.0,English Setter,English Setter,English Setter,English Setter,English Setter,English Setter
+english_setter_118,English Setter,inside,1.0,English Setter,English Setter,English Setter,English Setter,English Setter,English Setter
+english_setter_190,English Setter,clipped,0.93408203125,English Setter,English Setter,English Setter,English Setter,English Setter,English Setter
+english_setter_148,English Setter,clipped,0.9375696480401154,English Setter,English Setter,English Setter,English Setter,English Setter,English Setter
+english_setter_185,English Setter,clipped,0.5725308641975309,English Setter,English Setter,English Setter,English Setter,English Setter,English Setter
+english_setter_11,English Setter,inside,1.0,English Setter,English Setter,English Setter,English Setter,English Setter,English Setter
+english_setter_136,English Setter,clipped,0.40535486612834676,English Setter,English Setter,English Setter,English Setter,English Setter,English Setter
+english_setter_108,English Setter,inside,1.0,English Setter,English Setter,English Setter,English Setter,English Setter,English Setter
+english_setter_17,English Setter,inside,1.0,English Setter,English Setter,English Setter,English Setter,English Setter,English Setter
+english_setter_189,English Setter,clipped,0.8294804326752526,English Setter,English Setter,English Setter,English Setter,English Setter,English Setter
+english_setter_163,English Setter,inside,1.0,English Setter,English Setter,English Setter,English Setter,English Setter,English Setter
+english_setter_126,English Setter,inside,1.0,English Setter,English Setter,English Setter,English Setter,English Setter,English Setter
+english_setter_107,English Setter,clipped,0.9048967940272289,English Setter,English Setter,English Setter,English Setter,English Setter,English Setter
+english_setter_103,English Setter,clipped,0.8833113742575598,English Setter,English Setter,English Setter,English Setter,English Setter,English Setter
+german_shorthaired_141,German Shorthaired,clipped,0.8089080459770115,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired
+german_shorthaired_115,German Shorthaired,clipped,0.9441362592266418,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired
+german_shorthaired_101,German Shorthaired,inside,1.0,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired
+german_shorthaired_150,German Shorthaired,inside,1.0,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired
+german_shorthaired_16,German Shorthaired,clipped,0.9297385620915032,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired
+german_shorthaired_186,German Shorthaired,clipped,0.6417037761123783,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired
+german_shorthaired_159,German Shorthaired,inside,1.0,German Shorthaired,German Shorthaired,Beagle,German Shorthaired,German Shorthaired,German Shorthaired
+german_shorthaired_127,German Shorthaired,clipped,0.5833937481342488,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired
+german_shorthaired_15,German Shorthaired,clipped,0.6548781047912992,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired
+german_shorthaired_167,German Shorthaired,clipped,0.9279448621553883,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired
+german_shorthaired_153,German Shorthaired,clipped,0.8460144927536233,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired
+german_shorthaired_129,German Shorthaired,inside,1.0,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired
+german_shorthaired_168,German Shorthaired,clipped,0.9380927627771947,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired
+german_shorthaired_140,German Shorthaired,inside,1.0,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired
+german_shorthaired_109,German Shorthaired,inside,1.0,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired
+german_shorthaired_146,German Shorthaired,inside,1.0,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired
+german_shorthaired_132,German Shorthaired,inside,1.0,German Shorthaired,Beagle,German Shorthaired,Beagle,German Shorthaired,Beagle
+german_shorthaired_18,German Shorthaired,clipped,0.4556737588652482,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired
+german_shorthaired_180,German Shorthaired,clipped,0.6452545987736603,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired,German Shorthaired
+german_shorthaired_160,German Shorthaired,clipped,0.9702346806419387,American Bulldog,German Shorthaired,Boxer,German Shorthaired,Basset Hound,German Shorthaired
+great_pyrenees_166,Great Pyrenees,clipped,0.9717551483090875,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees
+great_pyrenees_162,Great Pyrenees,clipped,0.9669471153846154,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees
+great_pyrenees_14,Great Pyrenees,clipped,0.8841143033796989,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees
+great_pyrenees_120,Great Pyrenees,clipped,0.8969801553062986,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees
+great_pyrenees_16,Great Pyrenees,clipped,0.9704569434299167,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees
+great_pyrenees_173,Great Pyrenees,inside,1.0,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees
+great_pyrenees_148,Great Pyrenees,inside,1.0,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees
+great_pyrenees_100,Great Pyrenees,inside,1.0,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees
+great_pyrenees_150,Great Pyrenees,inside,1.0,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees
+great_pyrenees_175,Great Pyrenees,inside,1.0,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees
+great_pyrenees_113,Great Pyrenees,inside,1.0,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees
+great_pyrenees_178,Great Pyrenees,clipped,0.758405281868969,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees
+great_pyrenees_107,Great Pyrenees,clipped,0.5587327447610599,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees
+great_pyrenees_174,Great Pyrenees,inside,1.0,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees
+great_pyrenees_109,Great Pyrenees,inside,1.0,Leonberger,Great Pyrenees,Great Pyrenees,Great Pyrenees,Leonberger,Great Pyrenees
+great_pyrenees_184,Great Pyrenees,inside,1.0,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees
+great_pyrenees_183,Great Pyrenees,inside,1.0,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees
+great_pyrenees_137,Great Pyrenees,clipped,0.9460547504025764,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees
+great_pyrenees_139,Great Pyrenees,inside,1.0,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees
+great_pyrenees_15,Great Pyrenees,clipped,0.7827160493827161,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees
+havanese_148,Havanese,clipped,0.70246492827138,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+havanese_156,Havanese,inside,1.0,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+havanese_125,Havanese,clipped,0.9009375000000001,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+havanese_11,Havanese,clipped,0.88681592039801,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+havanese_187,Havanese,clipped,0.7751366155515651,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+havanese_163,Havanese,inside,1.0,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+havanese_137,Havanese,clipped,0.9822097378277153,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+havanese_157,Havanese,inside,1.0,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+havanese_181,Havanese,inside,1.0,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+havanese_110,Havanese,inside,1.0,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+havanese_133,Havanese,inside,1.0,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+havanese_152,Havanese,inside,1.0,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+havanese_145,Havanese,inside,1.0,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+havanese_101,Havanese,clipped,0.7663357629545826,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+havanese_143,Havanese,inside,1.0,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+havanese_130,Havanese,clipped,0.9059558335088543,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+havanese_113,Havanese,clipped,0.9624112697673145,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+havanese_116,Havanese,inside,1.0,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+havanese_172,Havanese,inside,1.0,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+havanese_103,Havanese,clipped,0.7373621224589747,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+japanese_chin_102,Japanese Chin,inside,1.0,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin
+japanese_chin_113,Japanese Chin,clipped,0.9559891107078041,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin
+japanese_chin_161,Japanese Chin,clipped,0.9312683284457478,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin
+japanese_chin_163,Japanese Chin,inside,1.0,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin
+japanese_chin_160,Japanese Chin,clipped,0.835752018944684,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin
+japanese_chin_146,Japanese Chin,clipped,0.97314453125,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin
+japanese_chin_156,Japanese Chin,clipped,0.8664000710921532,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin
+japanese_chin_118,Japanese Chin,inside,1.0,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin
+japanese_chin_108,Japanese Chin,inside,1.0,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin
+japanese_chin_152,Japanese Chin,inside,1.0,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin
+japanese_chin_139,Japanese Chin,inside,1.0,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin
+japanese_chin_16,Japanese Chin,clipped,0.8039795114263201,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin
+japanese_chin_132,Japanese Chin,clipped,0.6937798221378326,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin
+japanese_chin_15,Japanese Chin,inside,1.0,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin
+japanese_chin_134,Japanese Chin,inside,1.0,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin
+japanese_chin_119,Japanese Chin,inside,1.0,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin
+japanese_chin_12,Japanese Chin,clipped,0.6838302542527895,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin
+japanese_chin_140,Japanese Chin,inside,1.0,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin
+japanese_chin_169,Japanese Chin,clipped,0.7115756683418308,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin
+japanese_chin_130,Japanese Chin,clipped,0.772731965011713,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin,Japanese Chin
+keeshond_160,Keeshond,clipped,0.7922383642722626,Keeshond,Pomeranian,Keeshond,Keeshond,Keeshond,Pomeranian
+keeshond_153,Keeshond,inside,1.0,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond
+keeshond_118,Keeshond,clipped,0.9522058823529412,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond
+keeshond_119,Keeshond,inside,1.0,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond
+keeshond_170,Keeshond,inside,1.0,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond
+keeshond_103,Keeshond,clipped,0.9735655737704917,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond
+keeshond_115,Keeshond,inside,1.0,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond
+keeshond_140,Keeshond,clipped,0.7979074374493043,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond
+keeshond_172,Keeshond,inside,1.0,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond
+keeshond_131,Keeshond,clipped,0.884375,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond
+keeshond_117,Keeshond,clipped,0.9911526417814006,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond
+keeshond_180,Keeshond,clipped,0.40040608860362753,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond
+keeshond_111,Keeshond,clipped,0.9706439393939393,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond
+keeshond_176,Keeshond,inside,1.0,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond
+keeshond_189,Keeshond,clipped,0.9437759126301952,Pomeranian,Keeshond,Keeshond,Keeshond,Pomeranian,Keeshond
+keeshond_18,Keeshond,clipped,0.76838275225372,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond
+keeshond_171,Keeshond,clipped,0.9611625514403292,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond
+keeshond_112,Keeshond,inside,1.0,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond
+keeshond_132,Keeshond,inside,1.0,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond
+keeshond_152,Keeshond,inside,1.0,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond,Keeshond
+leonberger_137,Leonberger,clipped,0.9594298245614034,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger
+leonberger_122,Leonberger,clipped,0.9656350482315113,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger
+leonberger_155,Leonberger,inside,1.0,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger
+leonberger_190,Leonberger,clipped,0.8468689528597365,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger
+leonberger_163,Leonberger,clipped,0.9333330486082638,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger
+leonberger_160,Leonberger,clipped,0.9235181193984148,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger
+leonberger_178,Leonberger,clipped,0.5047572686639819,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger
+leonberger_170,Leonberger,clipped,0.8801014173998042,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger
+leonberger_150,Leonberger,clipped,0.9488019700444711,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger
+leonberger_117,Leonberger,clipped,0.773001508295626,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger
+leonberger_129,Leonberger,clipped,0.7152230971128608,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger
+leonberger_187,Leonberger,clipped,0.8790025151942514,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger
+leonberger_161,Leonberger,clipped,0.7997800586510264,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger
+leonberger_125,Leonberger,clipped,0.6366120218579235,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger
+leonberger_107,Leonberger,inside,1.0,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger
+leonberger_157,Leonberger,inside,1.0,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger
+leonberger_143,Leonberger,inside,1.0,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger
+leonberger_102,Leonberger,inside,1.0,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger
+leonberger_176,Leonberger,inside,1.0,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger
+leonberger_135,Leonberger,clipped,0.9223859972362967,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger,Leonberger
+Maine_Coon_131,Maine Coon,inside,1.0,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon
+Maine_Coon_170,Maine Coon,clipped,0.7874011393175157,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon
+Maine_Coon_186,Maine Coon,clipped,0.4977094516736461,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon
+Maine_Coon_14,Maine Coon,inside,1.0,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon
+Maine_Coon_121,Maine Coon,inside,1.0,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon
+Maine_Coon_129,Maine Coon,inside,1.0,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon
+Maine_Coon_167,Maine Coon,inside,1.0,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon
+Maine_Coon_191,Maine Coon,inside,1.0,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon
+Maine_Coon_214,Maine Coon,clipped,0.9841417910447761,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon
+Maine_Coon_132,Maine Coon,clipped,0.9270833333333333,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon
+Maine_Coon_140,Maine Coon,inside,1.0,Bengal,Bengal,Maine Coon,Maine Coon,Maine Coon,Egyptian Mau
+Maine_Coon_19,Maine Coon,inside,1.0,Persian,Persian,Persian,Persian,Persian,Persian
+Maine_Coon_159,Maine Coon,inside,1.0,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon
+Maine_Coon_143,Maine Coon,clipped,0.8708513708513709,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon
+Maine_Coon_204,Maine Coon,clipped,0.7979564963416929,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon
+Maine_Coon_106,Maine Coon,inside,1.0,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon
+Maine_Coon_154,Maine Coon,clipped,0.9804369918699187,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon
+Maine_Coon_144,Maine Coon,clipped,0.9216796414248644,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon
+Maine_Coon_153,Maine Coon,inside,1.0,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon
+Maine_Coon_13,Maine Coon,inside,1.0,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon
+miniature_pinscher_150,Miniature Pinscher,inside,1.0,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher
+miniature_pinscher_182,Miniature Pinscher,inside,1.0,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher
+miniature_pinscher_190,Miniature Pinscher,inside,1.0,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher
+miniature_pinscher_143,Miniature Pinscher,clipped,0.8681839734471314,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,Abyssinian,American Pit Bull Terrier
+miniature_pinscher_179,Miniature Pinscher,clipped,0.9482758620689655,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher
+miniature_pinscher_102,Miniature Pinscher,clipped,0.958991858237548,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher
+miniature_pinscher_129,Miniature Pinscher,inside,1.0,Miniature Pinscher,Chihuahua,Miniature Pinscher,Chihuahua,Chihuahua,Chihuahua
+miniature_pinscher_152,Miniature Pinscher,inside,1.0,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher
+miniature_pinscher_135,Miniature Pinscher,inside,1.0,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher
+miniature_pinscher_139,Miniature Pinscher,clipped,0.6283200670297445,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher
+miniature_pinscher_118,Miniature Pinscher,clipped,0.8579545454545454,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher
+miniature_pinscher_151,Miniature Pinscher,inside,1.0,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher
+miniature_pinscher_163,Miniature Pinscher,clipped,0.9849624060150376,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher
+miniature_pinscher_116,Miniature Pinscher,inside,1.0,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher
+miniature_pinscher_15,Miniature Pinscher,clipped,0.7927730419099729,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher
+miniature_pinscher_172,Miniature Pinscher,inside,1.0,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher
+miniature_pinscher_106,Miniature Pinscher,inside,1.0,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher
+miniature_pinscher_168,Miniature Pinscher,clipped,0.73373734053856,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher
+miniature_pinscher_181,Miniature Pinscher,clipped,0.6664333102041973,Miniature Pinscher,Yorkshire Terrier,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Yorkshire Terrier
+miniature_pinscher_159,Miniature Pinscher,clipped,0.9533045977011494,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher,Miniature Pinscher
+newfoundland_159,Newfoundland,inside,1.0,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland
+newfoundland_141,Newfoundland,clipped,0.7582082606166375,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland
+newfoundland_160,Newfoundland,clipped,0.730679576833423,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland
+newfoundland_138,Newfoundland,clipped,0.7218662070533978,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland
+newfoundland_146,Newfoundland,clipped,0.8414101563324121,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland
+newfoundland_179,Newfoundland,inside,1.0,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland
+newfoundland_175,Newfoundland,clipped,0.99535192563081,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland
+newfoundland_113,Newfoundland,clipped,0.6651162790697674,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland
+newfoundland_182,Newfoundland,clipped,0.877596418848072,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland
+newfoundland_161,Newfoundland,clipped,0.4311158926543542,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland
+newfoundland_112,Newfoundland,inside,1.0,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland
+newfoundland_10,Newfoundland,clipped,0.8448988077287807,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland
+newfoundland_105,Newfoundland,inside,1.0,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland
+newfoundland_188,Newfoundland,clipped,0.990154109589041,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland
+newfoundland_117,Newfoundland,clipped,0.9963109955130928,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland
+newfoundland_173,Newfoundland,clipped,0.834850295065349,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland
+newfoundland_158,Newfoundland,clipped,0.6703721384891678,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland
+newfoundland_125,Newfoundland,inside,1.0,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Leonberger
+newfoundland_121,Newfoundland,inside,1.0,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland,Newfoundland
+Persian_173,Persian,inside,1.0,Persian,Persian,Persian,Persian,Persian,Persian
+Persian_188,Persian,inside,1.0,Persian,Persian,Persian,Persian,Persian,Persian
+Persian_13,Persian,clipped,0.7134229214702954,Persian,Persian,Persian,Persian,Persian,Persian
+Persian_112,Persian,clipped,0.9313084881627727,Persian,Persian,Persian,Persian,Persian,Persian
+Persian_180,Persian,clipped,0.9133817427385892,Persian,Persian,Persian,Persian,Persian,Persian
+Persian_136,Persian,inside,1.0,Persian,Persian,Persian,Persian,Persian,Persian
+Persian_202,Persian,clipped,0.699823114522026,Maine Coon,Persian,Maine Coon,Persian,Persian,Persian
+Persian_12,Persian,clipped,0.7250090697463495,Persian,Persian,Persian,Persian,Persian,Persian
+Persian_174,Persian,clipped,0.5705858166931836,Persian,Persian,Persian,Persian,Persian,Persian
+Persian_159,Persian,inside,1.0,Persian,Persian,Persian,Persian,Persian,Ragdoll
+Persian_195,Persian,clipped,0.7795512375665047,Persian,Persian,Persian,Persian,Persian,Persian
+Persian_139,Persian,clipped,0.9090977538808003,Persian,Persian,Persian,Persian,Persian,Persian
+Persian_169,Persian,clipped,0.7984917043740574,Persian,Persian,Persian,Persian,Persian,Persian
+Persian_105,Persian,inside,1.0,Persian,Persian,Persian,Persian,Persian,Persian
+Persian_144,Persian,inside,1.0,Persian,Persian,Ragdoll,Ragdoll,Ragdoll,Ragdoll
+Persian_132,Persian,clipped,0.8799129614093959,Persian,Persian,Persian,Persian,Persian,Persian
+Persian_18,Persian,clipped,0.9609283868787406,Persian,Persian,Persian,Persian,Persian,Persian
+Persian_179,Persian,clipped,0.8969156447417317,Persian,Persian,Persian,Persian,Persian,Persian
+Persian_107,Persian,clipped,0.7075789339940283,Persian,Persian,Maine Coon,Persian,Persian,Persian
+Persian_141,Persian,clipped,0.900952516517799,Persian,Persian,Persian,Persian,Persian,Persian
+pomeranian_156,Pomeranian,inside,1.0,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian
+pomeranian_108,Pomeranian,clipped,0.9699182242990654,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian
+pomeranian_16,Pomeranian,inside,1.0,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian
+pomeranian_178,Pomeranian,clipped,0.892926158787186,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian
+pomeranian_124,Pomeranian,inside,1.0,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian
+pomeranian_130,Pomeranian,clipped,0.8073877764690486,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian
+pomeranian_102,Pomeranian,inside,1.0,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian
+pomeranian_121,Pomeranian,clipped,0.842867924528302,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian
+pomeranian_100,Pomeranian,inside,1.0,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian
+pomeranian_143,Pomeranian,clipped,0.8565051020408163,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian
+pomeranian_187,Pomeranian,inside,1.0,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian
+pomeranian_112,Pomeranian,clipped,0.6240177929777733,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian
+pomeranian_153,Pomeranian,inside,1.0,Pomeranian,Newfoundland,Pomeranian,Newfoundland,Pomeranian,Pomeranian
+pomeranian_10,Pomeranian,inside,1.0,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian
+pomeranian_113,Pomeranian,inside,1.0,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian
+pomeranian_12,Pomeranian,clipped,0.8997137286894562,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian
+pomeranian_174,Pomeranian,clipped,0.9598214285714286,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian
+pomeranian_118,Pomeranian,inside,1.0,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian
+pomeranian_106,Pomeranian,inside,1.0,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian
+pomeranian_125,Pomeranian,inside,1.0,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian,Pomeranian
+pug_120,Pug,clipped,0.895639534883721,Pug,Pug,Pug,Pug,Pug,Pug
+pug_186,Pug,inside,1.0,Pug,Pug,Pug,Pug,Pug,Pug
+pug_190,Pug,clipped,0.8549888686500706,Pug,Pug,Pug,Pug,Pug,Pug
+pug_146,Pug,clipped,0.9828920126402965,Pug,Pug,Pug,Pug,Pug,Pug
+pug_107,Pug,inside,1.0,Pug,Pug,Pug,Pug,Pug,Pug
+pug_125,Pug,clipped,0.8543485580660315,Pug,Pug,Pug,Pug,Pug,Pug
+pug_177,Pug,inside,1.0,Pug,Pug,Pug,Pug,Pug,Pug
+pug_123,Pug,clipped,0.8825283243887896,Pug,Pug,Pug,Pug,Pug,Pug
+pug_122,Pug,clipped,0.9252671743780833,Pug,Pug,Pug,Pug,Pug,Pug
+pug_130,Pug,clipped,0.7987028541563833,Pug,Pug,Pug,Pug,Pug,Pug
+pug_100,Pug,clipped,0.9408914728682171,Pug,Pug,Pug,Pug,Pug,Pug
+pug_151,Pug,clipped,0.6810150611467523,Pug,Pug,Pug,Pug,Pug,Pug
+pug_185,Pug,inside,1.0,Pug,Pug,Pug,Pug,Pug,Pug
+pug_173,Pug,clipped,0.9094065656565656,Pug,Pug,Pug,Pug,Pug,Pug
+pug_143,Pug,clipped,0.9731359649122807,Pug,Pug,Pug,Pug,Pug,Pug
+pug_140,Pug,clipped,0.8673349056603773,Pug,Pug,Pug,Pug,Pug,Pug
+pug_16,Pug,inside,1.0,Pug,Pug,Pug,Pug,Pug,Pug
+pug_163,Pug,clipped,0.9991039426523298,Pug,Pug,Pug,Pug,Pug,Pug
+pug_101,Pug,clipped,0.8283082077051926,Pug,Pug,Pug,Pug,Pug,Pug
+pug_139,Pug,clipped,0.9944556451612903,Pug,Pug,Pug,Pug,Pug,Pug
+Ragdoll_122,Ragdoll,clipped,0.9940104166666667,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll
+Ragdoll_192,Ragdoll,inside,1.0,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll
+Ragdoll_127,Ragdoll,inside,1.0,Birman,Birman,Birman,Birman,Birman,Ragdoll
+Ragdoll_165,Ragdoll,inside,1.0,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll
+Ragdoll_10,Ragdoll,inside,1.0,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll
+Ragdoll_174,Ragdoll,clipped,0.8736238380908432,Ragdoll,Ragdoll,Ragdoll,Birman,Ragdoll,Ragdoll
+Ragdoll_145,Ragdoll,inside,1.0,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll
+Ragdoll_124,Ragdoll,clipped,0.9071969696969696,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll
+Ragdoll_128,Ragdoll,clipped,0.7958267478186927,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll
+Ragdoll_146,Ragdoll,inside,1.0,Birman,Birman,Birman,Birman,Birman,Birman
+Ragdoll_177,Ragdoll,clipped,0.7035337301013374,Ragdoll,Ragdoll,Birman,Ragdoll,Ragdoll,Ragdoll
+Ragdoll_194,Ragdoll,clipped,0.6416825010594234,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll
+Ragdoll_137,Ragdoll,clipped,0.9858363309352518,Birman,Birman,Birman,Birman,Birman,Birman
+Ragdoll_107,Ragdoll,inside,1.0,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll
+Ragdoll_129,Ragdoll,inside,1.0,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll
+Ragdoll_191,Ragdoll,inside,1.0,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon,Maine Coon
+Ragdoll_110,Ragdoll,inside,1.0,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll
+Ragdoll_172,Ragdoll,clipped,0.7511142068935199,Ragdoll,Ragdoll,Ragdoll,Birman,Ragdoll,Ragdoll
+Ragdoll_168,Ragdoll,clipped,0.8707494344940111,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll
+Ragdoll_106,Ragdoll,inside,1.0,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll,Ragdoll
+Russian_Blue_140,Russian Blue,clipped,0.9243806234058107,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue
+Russian_Blue_111,Russian Blue,clipped,0.8136911138710077,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue
+Russian_Blue_19,Russian Blue,clipped,0.8171658027926574,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue
+Russian_Blue_179,Russian Blue,inside,1.0,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue
+Russian_Blue_106,Russian Blue,clipped,0.43330926346193527,British Shorthair,Russian Blue,British Shorthair,British Shorthair,British Shorthair,British Shorthair
+Russian_Blue_153,Russian Blue,clipped,0.9667207792207791,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue
+Russian_Blue_107,Russian Blue,clipped,0.5273878634952005,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue
+Russian_Blue_165,Russian Blue,inside,1.0,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue
+Russian_Blue_168,Russian Blue,inside,1.0,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue
+Russian_Blue_17,Russian Blue,clipped,0.7190766045345593,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue
+Russian_Blue_13,Russian Blue,inside,1.0,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Abyssinian
+Russian_Blue_116,Russian Blue,clipped,0.9394104803493449,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue
+Russian_Blue_12,Russian Blue,clipped,0.886411889596603,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue
+Russian_Blue_148,Russian Blue,inside,1.0,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue,British Shorthair
+Russian_Blue_159,Russian Blue,inside,1.0,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue,British Shorthair
+Russian_Blue_113,Russian Blue,clipped,0.8575211864406779,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue
+Russian_Blue_16,Russian Blue,clipped,0.4979578576069806,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue
+Russian_Blue_144,Russian Blue,clipped,0.6307911401993758,Russian Blue,Russian Blue,British Shorthair,Russian Blue,British Shorthair,Russian Blue
+Russian_Blue_109,Russian Blue,inside,1.0,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue
+Russian_Blue_143,Russian Blue,clipped,0.9258177570093458,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue,Russian Blue
+saint_bernard_126,Saint Bernard,inside,1.0,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard
+saint_bernard_125,Saint Bernard,clipped,0.9884141766341529,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard
+saint_bernard_117,Saint Bernard,clipped,0.7700723712217965,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard
+saint_bernard_177,Saint Bernard,inside,1.0,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard
+saint_bernard_108,Saint Bernard,inside,1.0,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard
+saint_bernard_116,Saint Bernard,clipped,0.8773575421241003,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard
+saint_bernard_118,Saint Bernard,clipped,0.9588879745712119,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard
+saint_bernard_17,Saint Bernard,clipped,0.9932193396226414,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard
+saint_bernard_12,Saint Bernard,inside,1.0,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard
+saint_bernard_140,Saint Bernard,inside,1.0,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard
+saint_bernard_18,Saint Bernard,clipped,0.6975954194644817,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard
+saint_bernard_134,Saint Bernard,clipped,0.765206812652068,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,American Bulldog
+saint_bernard_143,Saint Bernard,inside,1.0,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard
+saint_bernard_135,Saint Bernard,inside,1.0,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard
+saint_bernard_105,Saint Bernard,clipped,0.8312676957288394,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard
+saint_bernard_176,Saint Bernard,inside,1.0,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard
+saint_bernard_11,Saint Bernard,clipped,0.29400992241867274,English Setter,Saint Bernard,Saint Bernard,Saint Bernard,English Setter,Saint Bernard
+saint_bernard_109,Saint Bernard,inside,1.0,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard
+saint_bernard_136,Saint Bernard,inside,1.0,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard
+saint_bernard_157,Saint Bernard,inside,1.0,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard,Saint Bernard
+samoyed_175,Samoyed,inside,1.0,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed
+samoyed_114,Samoyed,inside,1.0,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed
+samoyed_101,Samoyed,inside,1.0,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed
+samoyed_110,Samoyed,inside,1.0,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed
+samoyed_129,Samoyed,clipped,0.7194444444444444,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed
+samoyed_160,Samoyed,clipped,0.5690476190476188,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed
+samoyed_122,Samoyed,inside,1.0,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed
+samoyed_180,Samoyed,inside,1.0,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed
+samoyed_13,Samoyed,clipped,0.512493978805395,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed
+samoyed_171,Samoyed,inside,1.0,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed
+samoyed_18,Samoyed,clipped,0.9162001240931653,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed
+samoyed_165,Samoyed,inside,1.0,Great Pyrenees,Great Pyrenees,Great Pyrenees,Great Pyrenees,Samoyed,Samoyed
+samoyed_164,Samoyed,inside,1.0,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed
+samoyed_148,Samoyed,inside,1.0,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed
+samoyed_168,Samoyed,clipped,0.5211442786069652,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed
+samoyed_190,Samoyed,inside,1.0,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed
+samoyed_105,Samoyed,clipped,0.9406370656370656,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed
+samoyed_11,Samoyed,clipped,0.6400533934009094,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed
+samoyed_111,Samoyed,inside,1.0,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed
+samoyed_189,Samoyed,inside,1.0,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed,Samoyed
+scottish_terrier_107,Scottish Terrier,inside,1.0,Scottish Terrier,Yorkshire Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Pomeranian
+scottish_terrier_16,Scottish Terrier,inside,1.0,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier
+scottish_terrier_179,Scottish Terrier,inside,1.0,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier
+scottish_terrier_123,Scottish Terrier,clipped,0.7174368474481571,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier
+scottish_terrier_113,Scottish Terrier,clipped,0.8390893380812736,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier
+scottish_terrier_130,Scottish Terrier,clipped,0.9272127329192547,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier
+scottish_terrier_181,Scottish Terrier,clipped,0.8367640424092037,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier
+scottish_terrier_156,Scottish Terrier,inside,1.0,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier
+scottish_terrier_142,Scottish Terrier,inside,1.0,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier
+scottish_terrier_105,Scottish Terrier,clipped,0.8712225274725275,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier
+scottish_terrier_18,Scottish Terrier,inside,1.0,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier
+scottish_terrier_177,Scottish Terrier,clipped,0.8195655648030239,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier
+scottish_terrier_190,Scottish Terrier,clipped,0.6602653265730396,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier
+scottish_terrier_146,Scottish Terrier,clipped,0.910543893129771,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier
+scottish_terrier_138,Scottish Terrier,clipped,0.9043367346938775,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier
+scottish_terrier_128,Scottish Terrier,clipped,0.9289772727272727,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier
+scottish_terrier_124,Scottish Terrier,clipped,0.741142902433225,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier
+scottish_terrier_125,Scottish Terrier,clipped,0.9212719298245614,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier
+scottish_terrier_183,Scottish Terrier,inside,1.0,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier
+scottish_terrier_10,Scottish Terrier,clipped,0.19857572855712963,Scottish Terrier,Scottish Terrier,Havanese,Scottish Terrier,Havanese,Scottish Terrier
+shiba_inu_132,Shiba Inu,clipped,0.9201667844047744,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu
+shiba_inu_120,Shiba Inu,inside,1.0,Shiba Inu,Abyssinian,Shiba Inu,Abyssinian,Shiba Inu,Abyssinian
+shiba_inu_116,Shiba Inu,inside,1.0,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu
+shiba_inu_113,Shiba Inu,inside,1.0,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu
+shiba_inu_108,Shiba Inu,clipped,0.9509803921568628,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu
+shiba_inu_114,Shiba Inu,inside,1.0,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu
+shiba_inu_185,Shiba Inu,clipped,0.68812375249501,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu
+shiba_inu_176,Shiba Inu,clipped,0.683596202949542,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu
+shiba_inu_170,Shiba Inu,clipped,0.8936879195165893,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu
+shiba_inu_14,Shiba Inu,inside,1.0,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu
+shiba_inu_163,Shiba Inu,clipped,0.8997201492537313,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu
+shiba_inu_13,Shiba Inu,clipped,0.45566762005118167,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu
+shiba_inu_160,Shiba Inu,clipped,0.6412803532008828,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu
+shiba_inu_161,Shiba Inu,inside,1.0,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu
+shiba_inu_127,Shiba Inu,clipped,0.894712430426716,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu
+shiba_inu_135,Shiba Inu,inside,1.0,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu
+shiba_inu_196,Shiba Inu,inside,1.0,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu
+shiba_inu_171,Shiba Inu,clipped,0.6625238560722432,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu
+shiba_inu_181,Shiba Inu,clipped,0.8504307916057506,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu
+shiba_inu_147,Shiba Inu,clipped,0.7399266413767746,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu,Shiba Inu
+Siamese_127,Siamese,clipped,0.7631480790749722,Siamese,Siamese,Siamese,Siamese,Siamese,Siamese
+Siamese_176,Siamese,clipped,0.8613976314320141,Siamese,Siamese,Siamese,Siamese,Siamese,Siamese
+Siamese_194,Siamese,clipped,0.5515350877192982,Birman,Siamese,Birman,Siamese,Siamese,Siamese
+Siamese_160,Siamese,inside,1.0,Siamese,Siamese,Siamese,Siamese,Siamese,Siamese
+Siamese_179,Siamese,inside,1.0,Siamese,Siamese,Siamese,Siamese,Siamese,Siamese
+Siamese_189,Siamese,clipped,0.8256524291978462,Siamese,Siamese,Siamese,Siamese,Siamese,Siamese
+Siamese_200,Siamese,clipped,0.7451879498800319,Siamese,Siamese,Siamese,Siamese,Siamese,Siamese
+Siamese_202,Siamese,clipped,0.8940477168762155,Siamese,Siamese,Siamese,Siamese,Siamese,Siamese
+Siamese_139,Siamese,clipped,0.7204515272244356,Siamese,Siamese,Siamese,Siamese,Siamese,Siamese
+Siamese_183,Siamese,inside,1.0,Siamese,Siamese,Siamese,Siamese,Siamese,Siamese
+Siamese_117,Siamese,inside,1.0,Siamese,Siamese,Siamese,Siamese,Siamese,Siamese
+Siamese_199,Siamese,inside,1.0,Siamese,Siamese,Siamese,Siamese,Siamese,Siamese
+Siamese_181,Siamese,clipped,0.9002659574468085,Siamese,Siamese,Siamese,Siamese,Siamese,Siamese
+Siamese_196,Siamese,inside,1.0,Siamese,Siamese,Siamese,Siamese,Siamese,Siamese
+Siamese_174,Siamese,inside,1.0,Siamese,Siamese,Siamese,Siamese,Siamese,Siamese
+Siamese_100,Siamese,inside,1.0,Birman,Birman,Birman,Birman,Birman,Siamese
+Siamese_149,Siamese,clipped,0.8284552845528456,Siamese,Siamese,Siamese,Siamese,Siamese,Siamese
+Siamese_135,Siamese,clipped,0.3905570060922541,Siamese,Maine Coon,Bombay,Birman,Siamese,Maine Coon
+Siamese_147,Siamese,inside,1.0,Siamese,Siamese,Siamese,Siamese,Siamese,Siamese
+Siamese_17,Siamese,clipped,0.920334049724782,Siamese,Siamese,Siamese,Siamese,Siamese,Siamese
+Sphynx_116,Sphynx,clipped,0.7627208856717054,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx
+Sphynx_168,Sphynx,clipped,0.6934369602763385,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx
+Sphynx_187,Sphynx,clipped,0.9789972899728996,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx
+Sphynx_142,Sphynx,clipped,0.6550756348347501,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx
+Sphynx_183,Sphynx,clipped,0.47886119257087006,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx
+Sphynx_137,Sphynx,clipped,0.7951965857985178,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx
+Sphynx_180,Sphynx,clipped,0.7673966931588767,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx
+Sphynx_131,Sphynx,clipped,0.6985448640387186,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx
+Sphynx_134,Sphynx,clipped,0.9208542713567839,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx
+Sphynx_18,Sphynx,inside,1.0,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx
+Sphynx_159,Sphynx,clipped,0.5736288118591353,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx
+Sphynx_17,Sphynx,clipped,0.9109686609686609,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx
+Sphynx_143,Sphynx,inside,1.0,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx
+Sphynx_200,Sphynx,clipped,0.7220342381632704,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx
+Sphynx_202,Sphynx,inside,1.0,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx
+Sphynx_164,Sphynx,inside,1.0,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx
+Sphynx_173,Sphynx,clipped,0.8755291906296339,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx
+Sphynx_171,Sphynx,clipped,0.9400510204081634,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx
+Sphynx_176,Sphynx,clipped,0.6641044014505026,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx
+Sphynx_133,Sphynx,clipped,0.6044600938967136,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx,Sphynx
+staffordshire_bull_terrier_127,Staffordshire Bull Terrier,inside,1.0,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier
+staffordshire_bull_terrier_158,Staffordshire Bull Terrier,inside,1.0,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier
+staffordshire_bull_terrier_150,Staffordshire Bull Terrier,inside,1.0,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier
+staffordshire_bull_terrier_163,Staffordshire Bull Terrier,inside,1.0,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier
+staffordshire_bull_terrier_113,Staffordshire Bull Terrier,clipped,0.680985572261529,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier
+staffordshire_bull_terrier_192,Staffordshire Bull Terrier,clipped,0.7116186523437498,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier
+staffordshire_bull_terrier_140,Staffordshire Bull Terrier,clipped,0.8689799051349171,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier
+staffordshire_bull_terrier_190,Staffordshire Bull Terrier,clipped,0.7818713583686061,Staffordshire Bull Terrier,American Bulldog,Staffordshire Bull Terrier,American Bulldog,American Bulldog,American Bulldog
+staffordshire_bull_terrier_147,Staffordshire Bull Terrier,clipped,0.5981848184818481,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier
+staffordshire_bull_terrier_136,Staffordshire Bull Terrier,clipped,0.8577804252199414,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier
+staffordshire_bull_terrier_194,Staffordshire Bull Terrier,clipped,0.8679347387520342,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier
+staffordshire_bull_terrier_119,Staffordshire Bull Terrier,inside,1.0,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier
+staffordshire_bull_terrier_152,Staffordshire Bull Terrier,inside,1.0,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier
+staffordshire_bull_terrier_132,Staffordshire Bull Terrier,inside,1.0,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier
+staffordshire_bull_terrier_134,Staffordshire Bull Terrier,inside,1.0,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier
+staffordshire_bull_terrier_138,Staffordshire Bull Terrier,clipped,0.9905155642023347,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier
+staffordshire_bull_terrier_174,Staffordshire Bull Terrier,clipped,0.8817554641678886,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier
+staffordshire_bull_terrier_16,Staffordshire Bull Terrier,clipped,0.7274023142713398,Staffordshire Bull Terrier,Staffordshire Bull Terrier,American Bulldog,American Bulldog,American Bulldog,American Bulldog
+staffordshire_bull_terrier_102,Staffordshire Bull Terrier,clipped,0.9984126984126984,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier
+staffordshire_bull_terrier_181,Staffordshire Bull Terrier,inside,1.0,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier
+wheaten_terrier_184,Wheaten Terrier,clipped,0.7481948368712116,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier
+wheaten_terrier_112,Wheaten Terrier,inside,1.0,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier
+wheaten_terrier_163,Wheaten Terrier,inside,1.0,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier
+wheaten_terrier_166,Wheaten Terrier,inside,1.0,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier
+wheaten_terrier_121,Wheaten Terrier,clipped,0.7442210234335014,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+wheaten_terrier_172,Wheaten Terrier,clipped,0.6129792727610128,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier
+wheaten_terrier_170,Wheaten Terrier,inside,1.0,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier
+wheaten_terrier_115,Wheaten Terrier,inside,1.0,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier
+wheaten_terrier_138,Wheaten Terrier,inside,1.0,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier
+wheaten_terrier_117,Wheaten Terrier,inside,1.0,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier
+wheaten_terrier_180,Wheaten Terrier,inside,1.0,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier
+wheaten_terrier_169,Wheaten Terrier,clipped,0.8932481751824818,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier
+wheaten_terrier_173,Wheaten Terrier,inside,1.0,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier
+wheaten_terrier_137,Wheaten Terrier,inside,1.0,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier
+wheaten_terrier_142,Wheaten Terrier,inside,1.0,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier
+wheaten_terrier_119,Wheaten Terrier,inside,1.0,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier
+wheaten_terrier_178,Wheaten Terrier,clipped,0.6978477680243862,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier
+wheaten_terrier_15,Wheaten Terrier,inside,1.0,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier
+wheaten_terrier_131,Wheaten Terrier,clipped,0.8389119223379512,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier
+wheaten_terrier_11,Wheaten Terrier,inside,1.0,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier,Wheaten Terrier
+yorkshire_terrier_146,Yorkshire Terrier,inside,1.0,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier
+yorkshire_terrier_13,Yorkshire Terrier,inside,1.0,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier
+yorkshire_terrier_110,Yorkshire Terrier,clipped,0.9297269420769774,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier
+yorkshire_terrier_112,Yorkshire Terrier,inside,1.0,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier
+yorkshire_terrier_186,Yorkshire Terrier,inside,1.0,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier
+yorkshire_terrier_114,Yorkshire Terrier,clipped,0.9715909090909091,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier
+yorkshire_terrier_151,Yorkshire Terrier,clipped,0.8384897978754162,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier
+yorkshire_terrier_16,Yorkshire Terrier,inside,1.0,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier
+yorkshire_terrier_170,Yorkshire Terrier,inside,1.0,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier
+yorkshire_terrier_163,Yorkshire Terrier,clipped,0.9295731707317073,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier
+yorkshire_terrier_167,Yorkshire Terrier,clipped,0.6295260472610097,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier
+yorkshire_terrier_129,Yorkshire Terrier,inside,1.0,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier
+yorkshire_terrier_125,Yorkshire Terrier,inside,1.0,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier,Scottish Terrier
+yorkshire_terrier_122,Yorkshire Terrier,clipped,0.8848684210526315,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier
+yorkshire_terrier_119,Yorkshire Terrier,inside,1.0,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier
+yorkshire_terrier_135,Yorkshire Terrier,inside,1.0,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier
+yorkshire_terrier_105,Yorkshire Terrier,inside,1.0,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier
+yorkshire_terrier_162,Yorkshire Terrier,inside,1.0,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier
+yorkshire_terrier_106,Yorkshire Terrier,inside,1.0,Havanese,Havanese,Havanese,Havanese,Havanese,Havanese
+yorkshire_terrier_117,Yorkshire Terrier,clipped,0.9049831081081081,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier,Yorkshire Terrier

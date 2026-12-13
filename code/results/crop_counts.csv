@@ -1,0 +1,10 @@
+group,seed,images,center_correct,head_correct,corrected,lost
+inside,201,317,300,292,3,11
+inside,202,317,298,291,4,11
+inside,203,317,297,286,6,17
+clipped,201,418,390,393,14,11
+clipped,202,418,388,390,11,9
+clipped,203,418,390,392,11,9
+all,201,735,690,685,17,22
+all,202,735,686,681,15,20
+all,203,735,687,678,17,26

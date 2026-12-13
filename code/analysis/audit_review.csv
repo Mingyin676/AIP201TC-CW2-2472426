@@ -1,0 +1,21 @@
+image_id,species,truth,predicted,confidence,method,seed,failure_category,visible_evidence
+Birman_36,Cat,Birman,Siamese,0.39407095313072205,frozen,201,Similar visible breed features,Blue eyes and darker markings around the nose and ears contrast with pale fur.
+staffordshire_bull_terrier_73,Dog,Staffordshire Bull Terrier,American Bulldog,0.515333354473114,frozen,201,Similar visible breed features,"The broad forehead, white blaze and short muzzle remain visible near the right edge."
+Siamese_222,Cat,Siamese,Birman,0.44144025444984436,frozen,201,Similar visible breed features,"The pale body, dark mask and dark ears remain visible together on the perch."
+american_pit_bull_terrier_4,Dog,American Pit Bull Terrier,Staffordshire Bull Terrier,0.7669355273246765,frozen,201,Head clipped by crop,The original shows the dog in profile. The crop cuts through its muzzle on the left.
+Abyssinian_206,Cat,Abyssinian,Bengal,0.4271654188632965,frozen,201,Limited view or lighting,Backlighting leaves much of the face in shadow against a white background.
+Ragdoll_58,Cat,Ragdoll,Persian,0.41655099391937256,frozen,201,Head clipped by crop,The original shows both eyes and ears. The crop cuts through the right side of the face.
+Siamese_224,Cat,Siamese,Chihuahua,0.9336056113243103,frozen,201,Limited view or lighting,The dark face occupies a small part of the crop against patterned upholstery.
+yorkshire_terrier_96,Dog,Yorkshire Terrier,Havanese,0.7223483920097351,frozen,201,Similar visible breed features,"Long pale hair hangs over the ears and muzzle, framing the dark nose."
+staffordshire_bull_terrier_55,Dog,Staffordshire Bull Terrier,American Pit Bull Terrier,0.8098081350326538,frozen,201,Similar visible breed features,"Folded ears, a brindled coat and a broad white chest are visible in a seated frontal view."
+staffordshire_bull_terrier_52,Dog,Staffordshire Bull Terrier,Boxer,0.7236534357070923,frozen,201,Head clipped by crop,Only one eye and part of the muzzle remain at the left border. The green sandal is still visible.
+staffordshire_bull_terrier_44,Dog,Staffordshire Bull Terrier,American Bulldog,0.4427317678928375,frozen,201,Similar visible breed features,A broad head and short white muzzle fill the frontal crop.
+american_pit_bull_terrier_87,Dog,American Pit Bull Terrier,Staffordshire Bull Terrier,0.4585539400577545,frozen,201,Body obscured by clothing,"A knitted sweater covers the chest and shoulders, leaving the head and forelegs exposed."
+miniature_pinscher_9,Dog,Miniature Pinscher,Chihuahua,0.4703451097011566,frozen,201,Head clipped by crop,The crop retains the collar and chest while cutting off both eyes and ears.
+Ragdoll_35,Cat,Ragdoll,Birman,0.9277306199073792,frozen,201,Similar visible breed features,"The dark ears and mask, blue eyes and pale long coat are all visible."
+american_pit_bull_terrier_61,Dog,American Pit Bull Terrier,American Bulldog,0.9367956519126892,frozen,201,Head clipped by crop,The left crop edge cuts off the nose visible in the original profile.
+american_pit_bull_terrier_94,Dog,American Pit Bull Terrier,American Bulldog,0.5077233910560608,frozen,201,Similar visible breed features,"A broad dark head, white blaze and open mouth are visible beside a fence."
+english_cocker_spaniel_195,Dog,English Cocker Spaniel,Havanese,0.9782881736755371,frozen,201,Similar visible breed features,"Long curly brown hair covers the ears, muzzle and feet."
+miniature_pinscher_45,Dog,Miniature Pinscher,Sphynx,0.7691020369529724,frozen,201,Limited view or lighting,Upright ears and a narrow face dominate the input. The crop removes the chain and most of the chest.
+american_pit_bull_terrier_9,Dog,American Pit Bull Terrier,American Bulldog,0.8367571830749512,frozen,201,Head clipped by crop,"The left edge cuts through the white face, removing an ear and part of one eye."
+British_Shorthair_78,Cat,British Shorthair,Maine Coon,0.6638706922531128,frozen,201,Limited view or lighting,The upward three-quarter view shows the face and chest but little of the body.

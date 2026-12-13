@@ -1,0 +1,40 @@
+{
+  "config": {
+    "method": "frozen",
+    "seed": 203,
+    "split_seed": 201,
+    "split_sha256": "e9ea3b334e5e250551eaa626e58f0a523361681d573ed05e8ea624b8a6e69ea7",
+    "epochs": 20,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "workers": 2,
+    "python": "3.11.16",
+    "torch": "2.5.1+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "pillow": "12.1.1",
+    "numpy": "2.4.3",
+    "cudnn": 90100,
+    "data_sha256": "50a8c327ccb0e1a29f5e779b3ed8c8589e34d9f8f5820f81d3ab1e26de5d71da",
+    "weights_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "code_sha256": {
+      "analyse.py": "705388d1996f75d43333e1991580423a7567d1b7b8343b16d87db52127d7dd4e",
+      "audit.py": "ef4eafc5879c7e01193d8572c00b2cc58d4e6ca7868f5d6e740b106783f89cfa",
+      "checks.py": "bce2e25a98cc4500c08cc02f735ee044efb14d0604c8d5ed5ba06a2a6dd27f6c",
+      "crop_check.py": "24f98edd582ffe2022d52ddf3552ea1fdd275e735c5b36b81ccfb0e3583e52a6",
+      "data.py": "74df22425b263bfc052f1fec99851f9af58c88c0b67ed2e3891581e5826e7e35",
+      "models.py": "1f6639a702435297ed933afb1065f820c07a32caadeb5e2faf251ae5a3728fdc",
+      "train.py": "cc7627577f8a96e243f70707b6fb5ad19343b7782a7ead6e3a8d0773e44e2e19"
+    }
+  },
+  "best_epoch": 14,
+  "best_val_accuracy": 0.9347826086956522,
+  "training_validation_seconds": 775.2933471000288,
+  "trainable_parameters": 18981,
+  "initial_head_sha256": "2abbac2df657a717da6d92a20d0594facbe6f90d896325ae424626114d66436b",
+  "test_accuracy": 0.8904333605887162,
+  "checkpoint_sha256": "55ef201891734764793f684791ae7e04fa129bcc8cbc9907587fb797551b5b08",
+  "predictions_sha256": "70e863fa118a40a181fd28c2d77d7c41999ecb24c083d31db08cf55346c117de",
+  "history_sha256": "3b841d60adfd7256ff52cc41819ce3910bce463d286695ccdcdf517160a38c23"
+}
