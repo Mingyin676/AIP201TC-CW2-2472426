@@ -19,7 +19,7 @@ Both files are included. The sample is the original Oxford-IIIT Pet test image `
 
 ## Run inference script
 
-Extract the ZIP and open `code/inference.ipynb` in Jupyter. Select the AIP201 kernel and run all cells.
+Download all files from Github and open `code/inference.ipynb` in Jupyter. Select the AIP201 kernel and run all cells.
 
 Alternatively, run this single command from the `code` directory in the AIP201 environment. It executes the same notebook cells in order.
 
